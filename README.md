@@ -6,13 +6,28 @@ Russian or English.
 
 **Research and reading aid, not a certified medical device. Check every contour, score and sentence.**
 
+## Download
+
+Current version: **1.3.12**. Click the package for your viewer:
+
+| Viewer | Download | macOS | Mac |
+|---|---|---|---|
+| IsiX DICOM Viewer 6+ (GitHub build) | [**PIRADSReportingTool-IsiX-1.3.12.zip**](https://github.com/ArtemSobolev95/PIRADS-macOS/raw/main/downloads/PIRADSReportingTool-IsiX-1.3.12.zip) | 15 or later | Apple silicon and Intel |
+| Horos 3.3/4.0 (untested) | [**PIRADSReportingTool-Horos-1.3.12.zip**](https://github.com/ArtemSobolev95/PIRADS-macOS/raw/main/downloads/PIRADSReportingTool-Horos-1.3.12.zip) | 11 or later | Apple silicon and Intel |
+
+The App Store version of IsiX loads no plugins; use the
+[GitHub build of IsiX](https://github.com/ThalesMMS/IsiX-DICOM-Viewer-macOS/releases).
+
 ## Install
 
-From a package: quit the viewer, unzip, double-click **Install PI-RADS Reporting Tool.command**.
+1. Quit the viewer.
+2. Unzip the package and double-click **Install PI-RADS Reporting Tool.command**. If macOS blocks it: System Settings ›
+   Privacy & Security › *Open Anyway*, then double-click it again.
+3. Open the viewer.
+
 From the source: double-click **Build and install for IsiX.command** (needs Xcode or its command line tools).
 
-IsiX 6 or later (GitHub build), macOS 15+; Horos 3.3/4.0, macOS 11+. Apple silicon and Intel. No Python and no
-download: the network is part of the plugin and runs on the Mac. Nothing is sent anywhere.
+No Python and no further download: the network is part of the plugin and runs on the Mac. Nothing is sent anywhere.
 
 Then *Plugins › ROI Tools › PI-RADS Reporting Tool*, or its toolbar button.
 
@@ -74,7 +89,7 @@ is no category (X). Biparametric protocol: DCE counts as not performed, so a PZ 
 ## Files the plugin writes
 
 `~/Library/Application Support/PI-RADS Reporting Tool/`: `Reports/` has the scores, PSA, comment and edited text of each study
-(named by Study Instance UID, readable only by your user account), `References/` the PDF you chose. Contours are ordinary brush
+(named by Study Instance UID, readable only by your user account), `References/` a PDF you chose yourself, if any. Contours are ordinary brush
 ROIs, saved by the viewer.
 
 ## Build
