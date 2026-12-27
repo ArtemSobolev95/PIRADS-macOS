@@ -1,0 +1,12 @@
+PI-RADS Reporting Tool
+Copyright (c) 2026 Artem Sobolev. BSD 3-Clause licence (LICENSE).
+
+Prostate zone model: MONAI Model Zoo, prostate_mri_anatomy 0.3.1, Copyright MONAI Consortium,
+Apache License 2.0 (Sources/Model/LICENSE-model.txt). Weights converted to another file format.
+
+PI-RADS is a registered trademark of the American College of Radiology (ACR). This plugin is not made,
+reviewed or endorsed by the ACR. PI-RADS v2.1 is licensed by the ACR under CC BY-NC-ND 4.0; the complete, unchanged document is included (Sources/References/PIRADS-v2-1.pdf).
+
+The toolbar icon is an original drawing.
+
+Plugin SDK headers in third_party/: GNU LGPL v3.
